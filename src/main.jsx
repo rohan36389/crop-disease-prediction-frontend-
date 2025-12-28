@@ -1,0 +1,11 @@
+import React from "react";
+import ReactDOM from "react-dom/client";
+import App from "./app";
+import { LanguageProvider } from "./i18n/LanguageContext";
+import "./index.css";
+
+ReactDOM.createRoot(document.getElementById("root")).render(
+    <LanguageProvider>
+        <App />
+    </LanguageProvider>
+);

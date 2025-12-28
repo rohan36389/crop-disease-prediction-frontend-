@@ -1,0 +1,15 @@
+{
+    "title": "AI Crop Monitoring System",
+    "upload_image": "Upload Leaf Image",
+    "predict": "Predict Disease",
+    "prediction_result": "Prediction Result",
+    "confidence": "Confidence",
+    "remedies": "Remedy Recommendation",
+    "chemical": "Chemical Remedies",
+    "organic": "Organic Remedies",
+    "prevention": "Preventive Measures",
+    "market_prices": "Live Market Prices",
+    "government_schemes": "Government Schemes",
+    "central_govt": "Central Government",
+    "state_govt": "State Government"
+}

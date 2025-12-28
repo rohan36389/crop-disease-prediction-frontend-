@@ -1,0 +1,15 @@
+{
+    "title": "एआई फसल निगरानी प्रणाली",
+    "upload_image": "पत्ती की तस्वीर अपलोड करें",
+    "predict": "रोग पहचानें",
+    "prediction_result": "पहचान परिणाम",
+    "confidence": "विश्वास स्तर",
+    "remedies": "उपचार सिफारिश",
+    "chemical": "रासायनिक उपचार",
+    "organic": "जैविक उपचार",
+    "prevention": "रोकथाम उपाय",
+    "market_prices": "सरकारी मंडी मूल्य",
+    "government_schemes": "सरकारी योजनाएं",
+    "central_govt": "केंद्र सरकार",
+    "state_govt": "राज्य सरकार"
+}
